@@ -98,6 +98,7 @@ this.crossbow_chukonu <- this.inherit("scripts/items/weapons/weapon", {
 		::Legends.Actives.grant(this, ::Legends.Active.ChukonuBurstBolt);
 		::Legends.Actives.grant(this, ::Legends.Active.ChukonuStrafingRun);
 		::Legends.Actives.grant(this, ::Legends.Active.ChukonuReloadBolt);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendImprovisedStrike);
 	}
 
 	function onCombatFinished()
