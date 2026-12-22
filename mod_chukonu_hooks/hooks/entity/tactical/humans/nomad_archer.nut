@@ -13,7 +13,7 @@
 			],
 			[
 				"weapons/crossbow_chukonu",
-				"scripts/items/ammo/chukonu_bolts"
+				"ammo/chukonu_bolts"
 			]
 
 		];
