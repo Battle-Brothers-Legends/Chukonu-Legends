@@ -1,7 +1,7 @@
 ::Mod_Chukonu <- {
 	ID = "mod_chukonu",
 	Name = "Chu-ko-nu",
-	Version = "1.1.12"
+	Version = "1.1.13"
 };
 
 ::mods_registerMod(::Mod_Chukonu.ID, ::Mod_Chukonu.Version, ::Mod_Chukonu.Name);
